@@ -1,0 +1,4 @@
+action_tier,customers,avg_clv,avg_cost,profitable_count,total_positive_net_val
+Tier 1: Digital,726,613.22,50.0,68,2082.51
+Tier 2: Call+Waiver,303,4201.13,150.0,134,36575.86
+Tier 3: Dedicated RM,971,6465.37,350.0,327,165898.69

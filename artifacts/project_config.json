@@ -1,0 +1,91 @@
+{
+  "validation_report": {
+    "status": "PASSED",
+    "total_customers": 10000,
+    "churn_rate_pct": 20.37,
+    "zero_balance_pct": 36.17,
+    "warnings": [
+      "Financial anomaly: 59 customers have EstimatedSalary < $1,000 (requires ratio clipping in preprocessing)."
+    ]
+  },
+  "econ_config": {
+    "deposit_net_margin": 0.015,
+    "annual_fee_per_product": 100.0,
+    "active_member_bonus": 50.0,
+    "horizon_years": 3.0,
+    "cost_low_balance": 50.0,
+    "cost_mid_balance": 150.0,
+    "cost_high_balance": 350.0,
+    "lift_1_2_active": 0.35,
+    "lift_1_2_inactive": 0.25,
+    "lift_3plus_products": 0.15
+  },
+  "opt_config": {
+    "total_budget": 50000.0,
+    "cap_tier1_digital": 300,
+    "cap_tier2_calls": 150,
+    "cap_tier3_rm": 100
+  },
+  "sim_config": {
+    "n_sims": 2000,
+    "random_seed": 42,
+    "horizon_years": [
+      1.5,
+      3.0,
+      4.0
+    ],
+    "deposit_net_margin": [
+      0.008,
+      0.015,
+      0.022
+    ],
+    "lift_mult_1_2": [
+      0.6,
+      1.0,
+      1.2
+    ],
+    "lift_mult_3plus": [
+      0.3,
+      1.0,
+      1.1
+    ],
+    "cost_multiplier": [
+      0.95,
+      1.0,
+      1.25
+    ],
+    "prob_noise_std": 0.1
+  },
+  "pulp_summary": {
+    "solver_stats": "solver: HiGHS\nstatus: Optimal (1)\nhas solution: True\nobjective: 133597.62\nbest bound: 133597.62\ngap: 0.0000%\ntime: 1.8469s (cpu 0.3100s)",
+    "selected_count": 214,
+    "total_spend": 50000.0,
+    "budget_util_pct": 100.0,
+    "total_net_value": 133597.62,
+    "roi_pct": 267.2,
+    "tier1_used": 21,
+    "tier2_used": 93,
+    "tier3_used": 100
+  },
+  "break_even_summary": {
+    "lift_breakeven_pct_of_base": 27.2,
+    "horizon_breakeven_years": 0.82,
+    "margin_breakeven_nim_pct": 0.3,
+    "seg3_lift_breakeven_pct_of_base": 28.5,
+    "seg3_actual_lift_breakeven_pct": 4.3
+  },
+  "row_counts": {
+    "ml_comparison.csv": 2,
+    "all_test_customers.csv": 2000,
+    "universe_customers.csv": 330,
+    "pulp_selected.csv": 214,
+    "tier_summary.csv": 3,
+    "segment_summary.csv": 2,
+    "strategy_benchmark.csv": 3,
+    "pulp_segment_mix.csv": 2,
+    "monte_carlo_worlds.csv": 2000,
+    "risk_summary.csv": 3,
+    "stress_scenarios.csv": 6
+  },
+  "has_budget_curve": false
+}

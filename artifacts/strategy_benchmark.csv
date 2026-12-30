@@ -1,0 +1,4 @@
+Strategy,Selected,Spend ($),True Net Val ($),ROI (%),Money-Losers Picked,T1/T2/T3
+1. Legacy (>0.70 uncal.),233,47150.0,114245.69,242.3,20,78/55/100
+2. ML-Only (cal. prob rank),266,50000.0,118039.36,236.1,31,99/67/100
+3. DI PuLP (Optimal),214,50000.0,133597.62,267.2,0,21/93/100

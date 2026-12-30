@@ -1,0 +1,3 @@
+Model,Mean Pred Prob (%),Actual Rate (%),Brier Score (↓ better),Log Loss (↓ better),ROC-AUC (↑),PR-AUC (↑)
+Legacy XGB (scale_pos_weight),35.7400016784668,20.35,0.1347,0.4213,0.8629,0.7142
+New DI XGB (Calibrated),20.45,20.35,0.1001,0.3339,0.8675,0.7173

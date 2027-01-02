@@ -59,7 +59,7 @@ pip install -U streamlit pandas numpy plotly
 streamlit run DI_app.py
 ```
 
-Version 1 (risk scoring and threshold view): [live demo](https://churn-d.streamlit.app/)
+Version 1 (risk scoring and threshold view): [live demo](https://bankchurnintelligencedashboard-etftwpv3ei29almtwc4utd.streamlit.app/)
 
 ## Author
 
